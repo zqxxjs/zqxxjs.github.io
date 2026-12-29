@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/APlayer.min.css">
+    <link rel="stylesheet" href="css/video-js.css">
+    <title>zqxxjs</title>
+</head>
+<body>
+    <div id="aplayer"></div>
+</body>
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="js/APlayer.min.js"></script>
+<script src="js/video.min.js"></script>
+<script>
+    const ap = new APlayer({
+        container: document.getElementById('aplayer'),
+        audio: [{
+            name: 'Song Title',
+            artist: 'Artist Name',
+            url: 'mp3/Change.mp3',
+            cover: 'mp3/cover/cover.jpg'
+        }]
+    });
+</script>
+</html>
